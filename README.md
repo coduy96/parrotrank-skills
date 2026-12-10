@@ -1,9 +1,18 @@
-# ParrotRank Agent Skills (`SKILL.md` + Outcome Workflows, MIT)
+# ParrotRank Agent Skills (`SKILL.md` + Outcome Workflows + Claude Code Plugin, MIT)
 
-> **ParrotRank offers both [ParrotRank Cloud](https://parrotrank.com)** (managed Streamable HTTP MCP server at `https://mcp.parrotrank.com/mcp` with 10 live SEO/AEO tools and non-expiring PAYG credits) **and MIT open-source Agent Skills, CLI, and local tools** in this repository.
+> **ParrotRank offers both [ParrotRank Cloud](https://parrotrank.com)** (managed Streamable HTTP MCP server at `https://mcp.parrotrank.com/mcp` with 10 live SEO/AEO tools and non-expiring PAYG credits) **and MIT open-source Agent Skills, Claude Code plugin manifests, CLI, and local tools** in this repository.
+
+## Install in Claude Code (Free Self-Hosted Marketplace)
+
+Run these two commands inside Claude Code to install the ParrotRank remote MCP server (`https://mcp.parrotrank.com/mcp`) and all 4 SEO/AEO skills:
+
+```bash
+/plugin marketplace add coduy96/parrotrank-skills
+/plugin install parrotrank@parrotrank-skills
+```
 
 ## Two Core `SKILL.md` Editions
-- **[`clawhub-api/SKILL.md`](./clawhub-api/SKILL.md)** — Strict **API & Remote MCP only** edition (zero shell/CLI commands) designed to pass dual virus/security scans on ClawHub and sandboxed agent marketplaces.
+- **[`clawhub-api/SKILL.md`](./clawhub-api/SKILL.md)** — Strict **API & Remote MCP only** edition (zero shell/CLI commands) designed to pass dual virus/security scans on ClawHub (`https://clawhub.ai/coduy96/skills/parrotrank`) and sandboxed agent marketplaces.
 - **[`github-claude-cli/SKILL.md`](./github-claude-cli/SKILL.md)** — Full **CLI + MCP + Offline `aeo-lint`** edition for Claude Code, Codex CLI, OpenClaw local, and GitHub agent setups.
 
 ## Outcome Workflow Skills
