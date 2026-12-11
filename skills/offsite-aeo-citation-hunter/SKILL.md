@@ -7,7 +7,7 @@ description: >-
   Use when auditing off-site AI citation gaps or planning AEO outreach.
 license: MIT
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
   homepage: "https://parrotrank.com"
 ---
 

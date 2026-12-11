@@ -1,4 +1,4 @@
-# ParrotRank Agent Plugin & Skills (Antigravity, Gemini CLI, Claude Code & OpenClaw, MIT)
+# ParrotRank Agent Plugin & Skills (Hermes Agent, Antigravity, Gemini CLI, Claude Code & OpenClaw, MIT)
 
 > **ParrotRank offers both [ParrotRank Cloud](https://parrotrank.com)** (managed Streamable HTTP MCP server at `https://mcp.parrotrank.com/mcp` with 10 live SEO/AEO tools, Google SERP, ChatGPT/Perplexity/Google AI Mode/Gemini citation checks, historical rank snapshots, weekly Watchdog, and non-expiring PAYG credits starting with 20 free credits) **and MIT open-source plugins, extensions, skills, CLI, and offline `aeo-lint` tools** in this repository.
 
@@ -43,16 +43,36 @@ Run these two commands inside Claude Code:
 /plugin install parrotrank@parrotrank-skills
 ```
 
-## 4. Two Core `SKILL.md` Editions & Outcome Workflows
+## 4. Install in Hermes Agent (Portable Agent Plugin v1)
 
-- **[`skills/parrotrank/SKILL.md`](./skills/parrotrank/SKILL.md)** (`parrotrank`) — Core MCP + CLI + offline `aeo-lint` skill for Antigravity, Gemini CLI, and Claude Code.
+Install the portable Hermes Agent plugin (`hermes/plugin.json` + `hermes/mcp.json` + 4 SEO/AEO skills + Hermes per-tool credit cost metadata), then authenticate with OAuth 2.1:
+
+```bash
+hermes plugins install coduy96/parrotrank-skills/hermes
+hermes mcp login parrotrank
+```
+
+Or add the remote MCP server standalone (OAuth 2.1), or install via Skills Hub:
+
+```bash
+hermes mcp add parrotrank https://mcp.parrotrank.com/mcp --auth oauth
+# Or discover individual skills via well-known / ClawHub:
+hermes skills search https://parrotrank.com
+hermes skills install clawhub/parrotrank
+```
+
+For headless VPS / Docker Hermes instances without a local browser, put `PARROTRANK_API_KEY=pr_live_...` in `~/.hermes/.env` and add `parrotrank` under `mcp_servers:` in `~/.hermes/config.yaml` with `Authorization: "Bearer ${PARROTRANK_API_KEY}"` (see [`hermes/README.md`](./hermes/README.md)).
+
+## 5. Two Core `SKILL.md` Editions & Outcome Workflows
+
+- **[`skills/parrotrank/SKILL.md`](./skills/parrotrank/SKILL.md)** (`parrotrank`) — Core MCP + CLI + offline `aeo-lint` skill for Hermes Agent, Antigravity, Gemini CLI, and Claude Code.
 - **[`skills/ship-seo/SKILL.md`](./skills/ship-seo/SKILL.md)** (`ship-seo`) — Pre-ship SEO/AEO quality gate combining offline `aeo-lint` with live Google PSI & SERP checks.
 - **[`skills/offsite-aeo-citation-hunter/SKILL.md`](./skills/offsite-aeo-citation-hunter/SKILL.md)** (`offsite-aeo-citation-hunter`) — Find exact Reddit threads, X Articles, and GitHub lists cited by ChatGPT, Perplexity, Google AI Mode, and Gemini.
 - **[`skills/youtube-to-seo-engine/SKILL.md`](./skills/youtube-to-seo-engine/SKILL.md)** (`youtube-to-seo-engine`) — Turn founder video transcripts into answer-first, citation-ready SEO/AEO articles.
 - **[`clawhub-api/SKILL.md`](./clawhub-api/SKILL.md)** — Strict **API & Remote MCP only** edition (zero shell/CLI commands) designed for ClawHub (`https://clawhub.ai/coduy96/skills/parrotrank`) and sandboxed agent marketplaces.
 - **[`github-claude-cli/SKILL.md`](./github-claude-cli/SKILL.md)** — Standalone full CLI + MCP + offline `aeo-lint` reference.
 
-## 5. Quick Connect (All Other Agents)
+## 6. Quick Connect (All Other Agents)
 
 - **Remote Streamable HTTP MCP:** `https://mcp.parrotrank.com/mcp` (OAuth 2.1 + PKCE + DCR/CIMD or `Authorization: Bearer pr_live_...`)
 - **Read-Only MCP (ChatGPT Free compatible):** `https://mcp.parrotrank.com/mcp?scope=readonly`

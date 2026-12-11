@@ -1,0 +1,78 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "parrotrank",
+  "version": "0.4.0",
+  "description": "Live Google SERP rankings, ChatGPT/Perplexity/Google AI Mode/Gemini citation checks, Core Web Vitals, technical AEO audits, and outcome SEO workflows via ParrotRank Cloud MCP.",
+  "author": {
+    "name": "ParrotRank",
+    "email": "support@parrotrank.com",
+    "url": "https://parrotrank.com"
+  },
+  "homepage": "https://parrotrank.com",
+  "repository": "https://github.com/coduy96/parrotrank-skills",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "aeo",
+    "serp",
+    "ai-citations",
+    "core-web-vitals",
+    "llms-txt",
+    "marketing",
+    "mcp",
+    "hermes",
+    "parrotrank"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "parrotrank": {
+          "timeout": 60,
+          "cost_unit": "credits",
+          "costs": {
+            "audit_site_aeo": {
+              "credits": 1,
+              "note": "Live technical AEO audit (robots.txt AI bots, llms.txt, JSON-LD)"
+            },
+            "check_page_speed": {
+              "credits": [1, 3],
+              "note": "1 cr Google PSI v5; 3 cr with strict_lighthouse: true"
+            },
+            "serp_rank_check": {
+              "credits": 1,
+              "note": "Live Google SERP ranking, PAA & AI Overview"
+            },
+            "ai_citation_check": {
+              "credits": [1, 5],
+              "note": "1-5 cr depending on engine count"
+            },
+            "keyword_intel": {
+              "credits": [1, 14],
+              "note": "1 cr autocomplete; 8 cr metrics; 14 cr +AI volume"
+            },
+            "competitor_gap": {
+              "credits": [1, 45],
+              "note": "1 cr offsite discussions; 8 cr keyword gap; 45 cr AI citation pages"
+            },
+            "domain_profile": {
+              "credits": [1, 39],
+              "note": "1 cr light DR; 4 cr standard; 39 cr 8-engine full_aeo"
+            },
+            "extract_competitor_page": {
+              "credits": 1,
+              "note": "Clean Markdown (<=8,000 chars) or site map"
+            },
+            "track_site_state": {
+              "credits": [0, 20],
+              "note": "0 cr register/history; metered run check"
+            },
+            "check_job": {
+              "credits": 0,
+              "note": "Zero-credit async job polling"
+            }
+          }
+        }
+      }
+    }
+  }
+}

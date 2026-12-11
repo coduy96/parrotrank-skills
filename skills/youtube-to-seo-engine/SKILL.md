@@ -7,7 +7,7 @@ description: >-
   or threads into high-ranking technical content.
 license: MIT
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
   homepage: "https://parrotrank.com"
 ---
 

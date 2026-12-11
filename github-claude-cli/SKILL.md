@@ -75,8 +75,15 @@ parrotrank track history example.com
 parrotrank job job_0123456789abcdef --wait --json
 ```
 
-## 4. Remote MCP Setup (Antigravity, Gemini CLI, Claude Code, Codex CLI, OpenClaw, Grok Build)
+## 4. Remote MCP Setup (Hermes Agent, Antigravity, Gemini CLI, Claude Code, Codex CLI, OpenClaw, Grok Build)
 
+- **Hermes Agent (Portable Plugin or MCP):**
+  ```bash
+  hermes plugins install coduy96/parrotrank-skills/hermes
+  hermes mcp login parrotrank
+  # or remote MCP standalone:
+  hermes mcp add parrotrank https://mcp.parrotrank.com/mcp --auth oauth
+  ```
 - **Google Antigravity (Plugin or MCP):**
   ```bash
   agy plugin install https://github.com/coduy96/parrotrank-skills

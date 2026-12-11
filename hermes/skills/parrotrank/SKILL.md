@@ -1,0 +1,71 @@
+---
+name: parrotrank
+description: >-
+  Run live Google SERP rank checks, ChatGPT/Perplexity/Google AI Mode/Gemini AI
+  citation audits, Core Web Vitals, technical AEO checks, competitor gaps, and
+  offline aeo-lint audits via ParrotRank Cloud MCP or CLI. Use when auditing
+  SEO, AEO, robots.txt AI bots, llms.txt, JSON-LD, or brand visibility in AI
+  search engines.
+license: MIT
+metadata:
+  version: "0.4.0"
+  homepage: "https://parrotrank.com"
+---
+
+# ParrotRank — Live SEO/AEO Intelligence (MCP + Local `aeo-lint` + CLI)
+
+ParrotRank provides **both** [ParrotRank Cloud](https://parrotrank.com) (`https://mcp.parrotrank.com/mcp` — 10 live SEO/AEO MCP tools, Google SERP, ChatGPT/Perplexity/Google AI Mode/Gemini citations, Google PSI v5, Ahrefs, DataForSEO, Similarweb, historical snapshots & weekly Watchdog) **and** MIT open-source local/CLI tools (`aeo-lint` and `parrotrank` CLI).
+
+## 1. Zero-Key Offline Local Audits (`$0 COGS`)
+
+When inspecting a local repository or build directory before deployment, run offline technical AEO checks without spending credits:
+
+```bash
+npx aeo-lint --dir ./dist --json
+# or via parrotrank CLI:
+npx parrotrank audit --local --dir ./dist --query "best mcp seo tool"
+```
+
+This checks:
+- `robots.txt` AI search bots (`OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `PerplexityBot`, `GrokBot`) vs training bots (`GPTBot`, `ClaudeBot`, `Google-Extended`, `CCBot`)
+- `llms.txt` and `llms-full.txt` Markdown structure & valid links
+- JSON-LD `@context`, `@type`, deprecated `HowTo` warnings, required schema fields, relative URLs, canonical & `hreflang`
+- `answer_first` `<= 60` word direct-answer coverage under headings
+
+## 2. Live ParrotRank Cloud MCP Tools (Preferred)
+
+When the `parrotrank` MCP server (`https://mcp.parrotrank.com/mcp`) is connected via OAuth 2.1, invoke tools directly:
+
+| Tool | Credits | Purpose |
+| :--- | :--- | :--- |
+| `audit_site_aeo` | `1` | Live technical AEO audit (`robots.txt` AI bots, `llms.txt`, JSON-LD, SSR, `fixes[]`) |
+| `check_page_speed` | `1` (`3` strict) | Core Web Vitals via Google PSI v5 (only pass `strict_lighthouse: true` when explicitly requested) |
+| `serp_rank_check` | `1` | Live Google SERP positions, People Also Ask, and AI Overviews |
+| `ai_citation_check` | `1–5` | Live brand & URL citations across `chatgpt`, `perplexity`, `google_ai_mode`, `gemini` |
+| `keyword_intel` | `1` / `8` / `14` | Autocomplete (`1`), keyword metrics/suggestions (`8`), AI volume (`14`) |
+| `competitor_gap` | `1` / `8` / `45` | Off-site discussions (`1`), keyword gap (`8`), AI citation pages (`45`) |
+| `domain_profile` | `1` / `4` / `39` | DR/backlinks/traffic (`1`–`4`) or 8-engine `full_aeo` rollup (`39`) |
+| `extract_competitor_page` | `1` | Clean Markdown (`<= 8,000` chars) or site map |
+| `track_site_state` | `0` | Register tracked domains, view history, configure Watchdog (Builder+) |
+| `check_job` | `0` | Poll async `job_id` when a live tool returns `status: "pending"` |
+
+## 3. CLI Alternative (Terminal & CI Workflows)
+
+```bash
+# Authenticate (20 free credits, OAuth 2.1 PKCE)
+npx parrotrank login
+
+# Live AEO audit, PageSpeed, SERP & AI citations
+npx parrotrank audit https://example.com --query "best aeo tool" --max-credits 2 --json
+npx parrotrank speed https://example.com --strategy mobile
+npx parrotrank serp "best mcp seo tool" --domain example.com --gl us --aio
+npx parrotrank aeo "best AEO audit tool" --domain example.com --brand Example --engines chatgpt,perplexity,google_ai_mode,gemini
+npx parrotrank gap example.com --mode offsite_discussions --query "seo mcp alternative"
+npx parrotrank job <job_id> --wait --json
+```
+
+## 4. Spend Safety & Async Handoff
+
+- Confirm before running batch operations costing `>= 8` credits (`45` cr `ai_citation_pages`, `39` cr `full_aeo`, `8–14` cr `keyword_intel`).
+- If any call returns `status: "pending"` with a `job_id`, call `check_job(job_id)` (or `parrotrank job <job_id> --wait`) at `0` credits instead of retrying the paid command.
+- If a call returns `402` with a checkout URL, share the URL with the user to add non-expiring PAYG credits.

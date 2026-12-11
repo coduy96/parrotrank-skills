@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "parrotrank",
   "displayName": "ParrotRank",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Live Google SERP rankings, ChatGPT/Perplexity/Gemini citations, Core Web Vitals, technical AEO audits, and outcome SEO workflows via ParrotRank MCP.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
