@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "parrotrank",
+  "displayName": "ParrotRank",
+  "version": "0.3.0",
+  "description": "Live Google SERP rankings, ChatGPT/Perplexity/Gemini citations, Core Web Vitals, technical AEO audits, and outcome SEO workflows via ParrotRank MCP.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Audit https://example.com for technical AEO, robots.txt AI bots, llms.txt, and JSON-LD schema",
+    "Check whether my brand is cited by ChatGPT, Perplexity, Google AI Mode, and Gemini for our top buyer prompt",
+    "Run a pre-ship SEO and Core Web Vitals gate on my landing page before deployment"
+  ],
+  "author": {
+    "name": "ParrotRank",
+    "email": "support@parrotrank.com",
+    "url": "https://parrotrank.com"
+  },
+  "homepage": "https://parrotrank.com",
+  "repository": "https://github.com/coduy96/parrotrank-skills",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "aeo",
+    "serp",
+    "ai-citations",
+    "core-web-vitals",
+    "llms-txt",
+    "marketing",
+    "mcp",
+    "parrotrank"
+  ]
+}

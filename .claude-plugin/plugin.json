@@ -1,7 +1,7 @@
 {
   "name": "parrotrank",
-  "version": "0.2.0",
-  "description": "Live Google SERP rankings, ChatGPT/Perplexity/Google AI Mode citations, Core Web Vitals, and technical AEO audits + outcome SEO skills via ParrotRank MCP server.",
+  "version": "0.3.0",
+  "description": "Live Google SERP rankings, ChatGPT/Perplexity/Google AI Mode/Gemini citations, Core Web Vitals, and technical AEO audits + outcome SEO skills via ParrotRank MCP server.",
   "author": {
     "name": "ParrotRank",
     "email": "support@parrotrank.com",
@@ -21,10 +21,10 @@
     "parrotrank"
   ],
   "skills": [
-    "./github-claude-cli",
-    "./offsite-aeo-citation-hunter",
-    "./pre-ship-repo-gate",
-    "./youtube-to-seo-engine"
+    "./skills/parrotrank",
+    "./skills/offsite-aeo-citation-hunter",
+    "./skills/ship-seo",
+    "./skills/youtube-to-seo-engine"
   ],
   "mcpServers": "./.mcp.json"
 }

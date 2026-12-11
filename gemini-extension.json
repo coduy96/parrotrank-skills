@@ -1,0 +1,11 @@
+{
+  "name": "parrotrank",
+  "version": "0.3.0",
+  "description": "Live Google SERP rankings, ChatGPT/Perplexity/Google AI Mode/Gemini citation checks, Core Web Vitals, technical AEO audits, and outcome SEO workflows via ParrotRank Cloud MCP.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "parrotrank": {
+      "httpUrl": "https://mcp.parrotrank.com/mcp"
+    }
+  }
+}

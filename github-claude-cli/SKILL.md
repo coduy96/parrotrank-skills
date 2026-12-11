@@ -75,8 +75,20 @@ parrotrank track history example.com
 parrotrank job job_0123456789abcdef --wait --json
 ```
 
-## 4. Remote MCP Setup (Claude Code, Codex CLI, OpenClaw, Grok Build)
+## 4. Remote MCP Setup (Antigravity, Gemini CLI, Claude Code, Codex CLI, OpenClaw, Grok Build)
 
+- **Google Antigravity (Plugin or MCP):**
+  ```bash
+  agy plugin install https://github.com/coduy96/parrotrank-skills
+  # or MCP only:
+  agy mcp add --type http parrotrank https://mcp.parrotrank.com/mcp
+  ```
+- **Google Gemini CLI (Extension or MCP):**
+  ```bash
+  gemini extensions install https://github.com/coduy96/parrotrank-skills
+  # or MCP only:
+  gemini mcp add --transport http --scope user parrotrank https://mcp.parrotrank.com/mcp
+  ```
 - **Claude Code:**
   ```bash
   claude mcp add --transport http parrotrank https://mcp.parrotrank.com/mcp --header "Authorization: Bearer $PARROTRANK_API_KEY"
