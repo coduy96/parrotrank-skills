@@ -28,7 +28,7 @@ parrotrank serp "<keyword>" --domain <domain> --gl us --aio --max-credits 1 --js
 parrotrank keywords "<keyword>" --mode autocomplete --max-credits 1 --json
 ```
 
-Optionally pull competitor angle from a top-ranking URL via `extract_page_content` (`1` cr):
+Optionally pull competitor angle from a top-ranking URL via `extract_competitor_page` (`1` cr):
 
 ```bash
 parrotrank extract <top-serp-url> --mode markdown --max-credits 1 --json

@@ -46,7 +46,7 @@ parrotrank gap <your-domain> --vs <competitor-domain> --mode ai_citation_pages -
 
 ## Step 3: Extract Winning Page Structure (`1` cr / URL)
 
-Call `extract_page_content` (`mode: "markdown"`) on the top cited third-party or competitor URL to see what facts, benchmarks, or comparison tables the LLM extracted:
+Call `extract_competitor_page` (`mode: "markdown"`) on the top cited third-party or competitor URL to see what facts, benchmarks, or comparison tables the LLM extracted:
 
 ```bash
 parrotrank extract <cited-url> --mode markdown --max-credits 1 --json

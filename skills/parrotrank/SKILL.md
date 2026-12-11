@@ -45,7 +45,7 @@ When the `parrotrank` MCP server (`https://mcp.parrotrank.com/mcp`) is connected
 | `keyword_intel` | `1` / `8` / `14` | Autocomplete (`1`), keyword metrics/suggestions (`8`), AI volume (`14`) |
 | `competitor_gap` | `1` / `8` / `45` | Off-site discussions (`1`), keyword gap (`8`), AI citation pages (`45`) |
 | `domain_profile` | `1` / `4` / `39` | DR/backlinks/traffic (`1`–`4`) or 8-engine `full_aeo` rollup (`39`) |
-| `extract_page_content` | `1` | Clean Markdown (`<= 8,000` chars) or site map |
+| `extract_competitor_page` | `1` | Clean Markdown (`<= 8,000` chars) or site map |
 | `track_site_state` | `0` | Register tracked domains, view history, configure Watchdog (Builder+) |
 | `check_job` | `0` | Poll async `job_id` when a live tool returns `status: "pending"` |
 
