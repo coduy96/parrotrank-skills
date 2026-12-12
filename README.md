@@ -76,7 +76,7 @@ For headless VPS / Docker Hermes instances without a local browser, put `PARROTR
 
 - **Remote Streamable HTTP MCP:** `https://mcp.parrotrank.com/mcp` (OAuth 2.1 + PKCE + DCR/CIMD or `Authorization: Bearer pr_live_...`)
 - **Read-Only MCP (ChatGPT Free compatible):** `https://mcp.parrotrank.com/mcp?scope=readonly`
-- **Offline Zero-Credit Linter:** `npx aeo-lint --dir ./dist --json`
+- **Offline Zero-Credit Linter:** `npx -y aeo-lint@0.1.0 --dir ./dist --json`
 - **Get 20 Free Credits:** https://parrotrank.com
 
 ## License

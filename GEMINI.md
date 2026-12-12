@@ -1,13 +1,13 @@
 # ParrotRank — Live SEO & AEO Intelligence (Gemini CLI Extension)
 
-ParrotRank provides **both** [ParrotRank Cloud](https://parrotrank.com) (managed Streamable HTTP MCP server at `https://mcp.parrotrank.com/mcp` with 10 live SEO/AEO tools, historical rank snapshots, weekly Watchdog, and non-expiring PAYG credits starting with 20 free credits) **and** MIT open-source local/CLI tools (`npx aeo-lint`, `npx parrotrank`).
+ParrotRank provides **both** [ParrotRank Cloud](https://parrotrank.com) (managed Streamable HTTP MCP server at `https://mcp.parrotrank.com/mcp` with 10 live SEO/AEO tools, historical rank snapshots, weekly Watchdog, and non-expiring PAYG credits starting with 20 free credits) **and** MIT open-source local/CLI tools (`npx -y aeo-lint@0.1.0`, `npx -y parrotrank@0.2.0`).
 
 ## Connecting & Authenticating
 
 This extension registers the `parrotrank` remote MCP server (`https://mcp.parrotrank.com/mcp`) using OAuth 2.1 with PKCE and Dynamic Client Registration:
 
 - Inside Gemini CLI, run `/mcp auth parrotrank` to sign in with Google or GitHub OAuth (20 free credits, no credit card required).
-- For offline zero-credit local HTML/build checks before deployment, run `npx aeo-lint --dir ./dist --json`.
+- For offline zero-credit local HTML/build checks before deployment, run `npx -y aeo-lint@0.1.0 --dir ./dist --json`.
 
 ## Available MCP Tools & Credit Guardrails
 
@@ -26,7 +26,7 @@ This extension registers the `parrotrank` remote MCP server (`https://mcp.parrot
 
 ## Agent Operating Rules
 
-1. **Zero-Cost Local First:** When inspecting local source/build output (`./dist`, `./out`, `./public`), run `npx aeo-lint` (`$0`, 0 credits) before calling live cloud tools.
+1. **Zero-Cost Local First:** When inspecting local source/build output (`./dist`, `./out`, `./public`), run `npx -y aeo-lint@0.1.0` (`$0`, 0 credits) before calling live cloud tools.
 2. **Async Timeout Handoff:** If any live tool returns `status: "pending"` and a `job_id`, call `check_job(job_id)` (`0` credits) instead of re-invoking the paid tool.
 3. **Confirm High-Credit Batch Tools:** Ask the user before calling batch modes costing `>= 8` credits (`keyword_intel` metrics/suggestions, `competitor_gap` keywords/`ai_citation_pages`, or `domain_profile` `full_aeo`).
 4. **Never Auto-Escalate Lighthouse:** Keep `strict_lighthouse: false` (default) on `check_page_speed` unless the user explicitly asks for DataForSEO Lighthouse (`3` cr).

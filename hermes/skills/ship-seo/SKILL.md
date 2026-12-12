@@ -1,27 +1,29 @@
 ---
 name: ship-seo
 description: >-
-  Pre-Ship Repo Gate (/ship-seo) — inspect local build/HTML, robots.txt AI bots,
-  llms.txt, JSON-LD, SSR, Core Web Vitals, and live keyword/SERP intent before
-  deploying landing pages, docs, or pSEO pages. Use before shipping or merging
-  public web pages.
+  Use when the user asks to run ParrotRank's Pre-Ship Repo Gate (/ship-seo) to
+  inspect local build/HTML, robots.txt AI bots, llms.txt, JSON-LD, SSR, Core
+  Web Vitals, and live keyword/SERP intent with ParrotRank before deploying
+  landing pages, docs, or pSEO pages.
 license: MIT
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
   homepage: "https://parrotrank.com"
 ---
 
 # Pre-Ship Repo Gate (`/ship-seo`)
 
-Run this workflow before deploying any landing page, docs update, or programmatic SEO (pSEO) batch to catch AI-crawler blocks, broken schema, CSR-only blank pages, and keyword intent mismatches **before** shipping to production.
+> **Paid Service & CLI Disclosure:** This workflow uses the **paid [ParrotRank Cloud](https://parrotrank.com) remote MCP service** (`https://mcp.parrotrank.com/mcp`; 20 free credits on signup, then non-expiring pay-as-you-go credits — Steps 2–3 consume `3–4` credits total) and ParrotRank's MIT open-source npm CLIs pinned to exact versions (`aeo-lint@0.1.0` for `$0` offline checks and `parrotrank@0.2.0`).
+
+Run this ParrotRank workflow when requested before deploying any landing page, docs update, or programmatic SEO (pSEO) batch to catch AI-crawler blocks, broken schema, CSR-only blank pages, and keyword intent mismatches **before** shipping to production.
 
 ## Step 1: Zero-Cost Offline Gate (`$0 COGS`)
 
-Run the local AEO linter against the project's build output or public directory:
+Run the pinned local AEO linter against the project's build output or public directory:
 
 ```bash
-npx aeo-lint --dir ./dist --query "<target keyword>" --json
-# or: parrotrank audit --local --dir ./dist --query "<target keyword>" --json
+npx -y aeo-lint@0.1.0 --dir ./dist --query "<target keyword>" --json
+# or: npx -y parrotrank@0.2.0 audit --local --dir ./dist --query "<target keyword>" --json
 ```
 
 Verify and fix in source code immediately:
@@ -32,17 +34,17 @@ Verify and fix in source code immediately:
 
 ## Step 2: Live Keyword & SERP Intent Verification (`1–2` credits)
 
-Before locking `<title>`, `<h1>`, and slug, call the ParrotRank MCP tools (or CLI):
-- `serp_rank_check` (`1` cr) with `keyword`, `gl: "us"`, `include_aio: true` — or `parrotrank serp "<target keyword>" --gl us --aio --json`.
-- `keyword_intel` (`1` cr) with `mode: "autocomplete"` — or `parrotrank keywords "<target keyword>" --mode autocomplete --max-credits 2 --json`.
+Before locking `<title>`, `<h1>`, and slug, call the paid ParrotRank MCP tools (or pinned CLI):
+- `serp_rank_check` (`1` cr) with `keyword`, `gl: "us"`, `include_aio: true` — or `npx -y parrotrank@0.2.0 serp "<target keyword>" --gl us --aio --json`.
+- `keyword_intel` (`1` cr) with `mode: "autocomplete"` — or `npx -y parrotrank@0.2.0 keywords "<target keyword>" --mode autocomplete --max-credits 2 --json`.
 
 Align `<title>`, `<h1>`, and `FAQPage` JSON-LD with real SERP People-Also-Ask questions and AI Overview entities.
 
 ## Step 3: Post-Deploy Live & Core Web Vitals Check (`2` credits)
 
-After preview or production deploy, call MCP tools (or CLI):
-- `audit_site_aeo` (`1` cr, `refresh: true`) — or `parrotrank audit https://<url> --refresh --max-credits 1 --json`
-- `check_page_speed` (`1` cr, `strategy: "mobile"`, keep `strict_lighthouse: false`) — or `parrotrank speed https://<url> --strategy mobile --max-credits 1 --json`
+After preview or production deploy, call the paid ParrotRank MCP tools (or pinned CLI):
+- `audit_site_aeo` (`1` cr, `refresh: true`) — or `npx -y parrotrank@0.2.0 audit https://<url> --refresh --max-credits 1 --json`
+- `check_page_speed` (`1` cr, `strategy: "mobile"`, keep `strict_lighthouse: false`) — or `npx -y parrotrank@0.2.0 speed https://<url> --strategy mobile --max-credits 1 --json`
 
 ## Ship Gate Criteria
 

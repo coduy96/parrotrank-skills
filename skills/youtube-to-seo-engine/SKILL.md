@@ -1,19 +1,21 @@
 ---
 name: youtube-to-seo-engine
 description: >-
-  Zero-Slop YouTube-to-SEO Engine — turn a founder's YouTube video transcript or
-  X Article plus live Google SERP/PAA/AI Overview data into an answer-first,
-  schema-valid SEO & AEO article. Use when repurposing founder videos, podcasts,
-  or threads into high-ranking technical content.
+  Use when the user asks for ParrotRank's YouTube-to-SEO Engine to turn a
+  founder's YouTube video transcript or X Article into an answer-first,
+  schema-valid SEO & AEO article grounded in live Google SERP/PAA/AI Overview
+  data from ParrotRank.
 license: MIT
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
   homepage: "https://parrotrank.com"
 ---
 
 # Zero-Slop YouTube-to-SEO Engine
 
-Generic AI-generated blog posts ("AI slop") lose rankings and churn readers. This workflow turns a founder's **real** YouTube video transcript or X Article — grounded in live Google SERP, People Also Ask (PAA), and AI Overview data from ParrotRank — into an authoritative, answer-first article engineered for both Google Search and AI citations.
+> **Paid Service & CLI Disclosure:** This workflow uses the **paid [ParrotRank Cloud](https://parrotrank.com) remote MCP service** (`https://mcp.parrotrank.com/mcp`; 20 free credits on signup, then non-expiring pay-as-you-go credits — Step 1 consumes `1–3` credits) and ParrotRank's MIT open-source npm CLIs pinned to exact versions (`parrotrank@0.2.0` and `aeo-lint@0.1.0` for `$0` offline checks).
+
+Generic AI-generated blog posts ("AI slop") lose rankings and churn readers. This ParrotRank workflow turns a founder's **real** YouTube video transcript or X Article — grounded in live Google SERP, People Also Ask (PAA), and AI Overview data from ParrotRank — into an authoritative, answer-first article engineered for both Google Search and AI citations.
 
 ## Inputs Required
 1. Video transcript or founder's X Article draft (contains real stories, numbers, and opinions).
@@ -21,17 +23,17 @@ Generic AI-generated blog posts ("AI slop") lose rankings and churn readers. Thi
 
 ## Step 1: Pull Live SERP, PAA & AI Overview Data (`1–2` credits)
 
-Call `serp_rank_check` and `keyword_intel` (`mode: "autocomplete"`) via ParrotRank MCP (or CLI):
+Call `serp_rank_check` and `keyword_intel` (`mode: "autocomplete"`) via the paid ParrotRank MCP service (or pinned CLI):
 
 ```bash
-parrotrank serp "<keyword>" --domain <domain> --gl us --aio --max-credits 1 --json
-parrotrank keywords "<keyword>" --mode autocomplete --max-credits 1 --json
+npx -y parrotrank@0.2.0 serp "<keyword>" --domain <domain> --gl us --aio --max-credits 1 --json
+npx -y parrotrank@0.2.0 keywords "<keyword>" --mode autocomplete --max-credits 1 --json
 ```
 
 Optionally pull competitor angle from a top-ranking URL via `extract_competitor_page` (`1` cr):
 
 ```bash
-parrotrank extract <top-serp-url> --mode markdown --max-credits 1 --json
+npx -y parrotrank@0.2.0 extract <top-serp-url> --mode markdown --max-credits 1 --json
 ```
 
 ## Step 2: Structure Answer-First + Zero-Slop Draft
@@ -43,11 +45,11 @@ Follow these strict content rules:
 
 ## Step 3: Pre-Publish Offline AEO Verification (`$0 COGS`)
 
-Save the rendered HTML or Markdown draft locally and run:
+Save the rendered HTML or Markdown draft locally and run the pinned offline linter:
 
 ```bash
-npx aeo-lint --dir ./dist --query "<keyword>" --json
-# or: parrotrank audit --local --dir ./dist --query "<keyword>" --json
+npx -y aeo-lint@0.1.0 --dir ./dist --query "<keyword>" --json
+# or: npx -y parrotrank@0.2.0 audit --local --dir ./dist --query "<keyword>" --json
 ```
 
 Confirm `answer_first_score >= 85`, valid JSON-LD `Article` + `FAQPage` schema (no deprecated `HowTo`), and clean `<h1>` -> `<h2>` -> `<h3>` hierarchy before publishing.

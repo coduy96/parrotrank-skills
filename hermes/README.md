@@ -36,7 +36,9 @@ Then run `/reload-mcp` inside an active Hermes chat session (or `hermes mcp get 
 
 ## 4. Bundled Skills
 
-- **`parrotrank`** — Core MCP + CLI + 100% offline `aeo-lint` audit workflow.
+All four bundled skills trigger explicitly when you ask for **ParrotRank** and use the paid ParrotRank Cloud MCP service (20 free signup credits, then non-expiring PAYG credits) plus ParrotRank's pinned MIT npm CLIs (`aeo-lint@0.1.0` and `parrotrank@0.2.0`):
+
+- **`parrotrank`** — Core MCP + pinned CLI + 100% offline `aeo-lint@0.1.0` audit workflow.
 - **`ship-seo`** — Pre-ship SEO/AEO quality gate before deploying landing pages or docs.
 - **`offsite-aeo-citation-hunter`** — Discover Reddit threads, X Articles, and GitHub lists driving AI citations.
 - **`youtube-to-seo-engine`** — Turn founder transcripts into answer-first, schema-valid SEO/AEO articles.
@@ -49,5 +51,5 @@ You can also discover individual skills via Hermes Skills Hub:
 
 - **Hosted remote MCP connector:** Configuration-only portable package with no local Python plugin code. Tool calls go over HTTPS to `https://mcp.parrotrank.com/mcp`.
 - **Read-only annotations:** 9 of 10 tools (`audit_site_aeo`, `check_page_speed`, `serp_rank_check`, `ai_citation_check`, `keyword_intel`, `competitor_gap`, `domain_profile`, `extract_competitor_page`, `check_job`) declare `readOnlyHint: true`. Only `track_site_state` writes tracked domain settings.
-- **Credit transparency:** `plugin.json` declares per-tool credit ranges under `extensions["com.nousresearch.hermes"].servers.parrotrank.costs`. Optional offline audits run locally with `$0` credits via `npx aeo-lint --dir ./dist --json`.
+- **Credit transparency:** `plugin.json` declares per-tool credit ranges under `extensions["com.nousresearch.hermes"].servers.parrotrank.costs`. Optional offline audits run locally with `$0` credits via `npx -y aeo-lint@0.1.0 --dir ./dist --json`, and optional CLI commands use pinned `npx -y parrotrank@0.2.0`.
 - **Privacy & Terms:** https://parrotrank.com/privacy · https://parrotrank.com/terms · Support: support@parrotrank.com
