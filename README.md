@@ -72,11 +72,24 @@ For headless VPS / Docker Hermes instances without a local browser, put `PARROTR
 - **[`clawhub-api/SKILL.md`](./clawhub-api/SKILL.md)** — Strict **API & Remote MCP only** edition (zero shell/CLI commands) designed for ClawHub (`https://clawhub.ai/coduy96/skills/parrotrank`) and sandboxed agent marketplaces.
 - **[`github-claude-cli/SKILL.md`](./github-claude-cli/SKILL.md)** — Standalone full CLI + MCP + offline `aeo-lint` reference.
 
-## 6. Quick Connect (All Other Agents)
+## 6. Pay-As-You-Go Comparison vs DataForSEO, Ahrefs & Semrush MCP
 
+| Platform | Entry Pricing | Hosted OAuth 2.1 MCP | 4-Engine AI Citations | Offline AEO Lint | Cached Repeat Cost |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **ParrotRank** | **Free (20 cr) · $19 PAYG (1,900 non-expiring cr)** | Yes (`mcp.parrotrank.com/mcp`) | ChatGPT, Perplexity, AI Mode, Gemini (`1–5 cr`) | MIT `npx aeo-lint` (`$0`) | **0 credits** |
+| **DataForSEO MCP** | $50 minimum deposit | Self-hosted / Basic Auth | Separate raw APIs | No | Billed every call |
+| **Ahrefs MCP** | $129+/mo recurring seat | Yes | Add-on | No | Seat units |
+| **Semrush MCP** | $139–$199+/mo recurring seat | Yes | Add-on | No | Seat units |
+
+## 7. Quick Connect & Discovery (All Other Agents)
+
+- **Claude Code (1-Line OAuth 2.1):** `claude mcp add --transport http parrotrank https://mcp.parrotrank.com/mcp`
 - **Remote Streamable HTTP MCP:** `https://mcp.parrotrank.com/mcp` (OAuth 2.1 + PKCE + DCR/CIMD or `Authorization: Bearer pr_live_...`)
 - **Read-Only MCP (ChatGPT Free compatible):** `https://mcp.parrotrank.com/mcp?scope=readonly`
 - **Offline Zero-Credit Linter:** `npx -y aeo-lint@0.1.0 --dir ./dist --json`
+- **Pricing & Non-Expiring Packs:** https://parrotrank.com/pricing
+- **Full Comparison Guide:** https://parrotrank.com/vs/dataforseo-ahrefs-semrush
+- **Official Docs & OpenAPI 3.1 Spec:** https://parrotrank.com/docs | https://parrotrank.com/openapi.json
 - **Get 20 Free Credits:** https://parrotrank.com
 
 ## License
