@@ -1,0 +1,26 @@
+{
+  "name": "parrotrank",
+  "version": "0.5.0",
+  "author": {
+    "name": "ParrotRank",
+    "email": "support@parrotrank.com",
+    "url": "https://parrotrank.com"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/coduy96/parrotrank-skills",
+  "homepage": "https://parrotrank.com",
+  "keywords": [
+    "seo",
+    "aeo",
+    "serp",
+    "ai-citations",
+    "core-web-vitals",
+    "marketing",
+    "mcp",
+    "parrotrank"
+  ],
+  "description": "Check AI citations, investigate ranking changes and prepare SEO fixes with ParrotRank Cloud. Live checks use credits.",
+  "logo": "./assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

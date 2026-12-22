@@ -1,7 +1,7 @@
 ---
 name: parrotrank-api
 description: Live Google SERP rankings, ChatGPT/Perplexity/Google AI Mode citation checks, technical AEO audits, Core Web Vitals, keyword intelligence, competitor gaps, and rank history via ParrotRank Cloud REST API and Remote Streamable HTTP MCP.
-version: 0.1.0
+version: 0.2.0
 license: MIT
 homepage: https://parrotrank.com
 ---
@@ -9,6 +9,10 @@ homepage: https://parrotrank.com
 # ParrotRank — Live SEO & AEO Intelligence (API & Remote MCP)
 
 Use this skill to give your agent live Google SERP positions, AI search engine citations (ChatGPT, Perplexity, Google AI Mode, Gemini), technical AEO audits (`robots.txt` AI bots, `llms.txt`, JSON-LD, answer-first copy), Core Web Vitals, keyword intelligence, competitor gap analysis, and historical rank tracking through ParrotRank Cloud.
+
+## Agent workflows
+
+Browse [108 prompts](https://parrotrank.com/examples) or read the [JSON catalog](https://parrotrank.com/examples/index.json). Confirm scope and credit limit before calling a tool. Never send private exports, buy credits or schedule recurring checks without explicit authorization.
 
 ## Connection Endpoints
 

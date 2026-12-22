@@ -2,9 +2,37 @@
 
 > **ParrotRank offers both [ParrotRank Cloud](https://parrotrank.com)** (managed Streamable HTTP MCP server at `https://mcp.parrotrank.com/mcp` with 10 live SEO/AEO tools, Google SERP, ChatGPT/Perplexity/Google AI Mode/Gemini citation checks, historical rank snapshots, weekly Watchdog, and non-expiring PAYG credits starting with 20 free credits) **and MIT open-source plugins, extensions, skills, CLI, and offline `aeo-lint` tools** in this repository.
 
+## Pick a task
+
+[Explore 108 prompts](https://parrotrank.com/examples?utm_source=github&utm_medium=marketplace&utm_campaign=agent30) or read the [JSON catalog](https://parrotrank.com/examples/index.json). Each row covers one scoped run. Use only the listed steps when working within that limit.
+
+| Task | Skill | Maximum credits |
+| --- | --- | ---: |
+| [Check ChatGPT citations](https://parrotrank.com/examples/check-chatgpt-citations) | [ai-citation-brief](./skills/ai-citation-brief/SKILL.md) | 2 |
+| [Audit a SaaS page](https://parrotrank.com/examples/audit-my-saas-website) | [seo-audit](./skills/seo-audit/SKILL.md) | 1 |
+| [Find competitor keywords](https://parrotrank.com/examples/find-competitor-keywords) | [competitor-keywords](./skills/competitor-keywords/SKILL.md) | 8 |
+| [Discover long-tail keywords](https://parrotrank.com/examples/discover-keywords) | [keyword-discovery](./skills/keyword-discovery/SKILL.md) | 1 |
+| [Write a search content brief](https://parrotrank.com/examples/create-seo-content-brief) | [seo-content-brief](./skills/seo-content-brief/SKILL.md) | 1 |
+| [Monitor Google rankings](https://parrotrank.com/examples/monitor-google-rankings) | [ranking-monitor](./skills/ranking-monitor/SKILL.md) | 1 |
+| [Monitor AI visibility](https://parrotrank.com/examples/find-ai-citation-opportunities) | [ai-visibility-monitor](./skills/ai-visibility-monitor/SKILL.md) | 4 |
+| [Find backlink opportunities](https://parrotrank.com/examples/find-backlink-opportunities) | [link-prospects](./skills/link-prospects/SKILL.md) | 1 |
+| [Fix Next.js SEO issues](https://parrotrank.com/examples/fix-nextjs-seo) | [seo-fix](./skills/seo-fix/SKILL.md) | 1 |
+| [Check SEO before launch](https://parrotrank.com/examples/pre-launch-seo) | [ship-seo](./skills/ship-seo/SKILL.md) | 0 |
+| [Turn a video into a search article](https://parrotrank.com/examples/youtube-to-seo) | [youtube-to-seo-engine](./skills/youtube-to-seo-engine/SKILL.md) | 1 |
+| [Investigate a traffic drop](https://parrotrank.com/examples/diagnose-traffic-drop) | [traffic-recovery](./skills/traffic-recovery/SKILL.md) | 1 |
+
+## Install from the Codex marketplace
+
+```bash
+codex plugin marketplace add coduy96/parrotrank-skills
+codex plugin add parrotrank@parrotrank-skills
+```
+
+This Git marketplace uses the portable plugin in `hermes/`. Authorize the remote MCP connection in your host. For clients supporting the Cursor plugin format, the root includes a `.cursor-plugin/plugin.json` manifest. [Other clients and manual setup](https://parrotrank.com/docs).
+
 ## Which sites did ChatGPT cite for a product question?
 
-[Connect ParrotRank in Claude](https://claude.ai/directory/connectors/parrotrank) and paste this question after signing in.
+[Connect ParrotRank in Claude](https://claude.ai/plugins/id/plugin_01XHDJBmhCUBMSaGD8wLJE1W) and paste this question after signing in.
 
 > Use ParrotRank to check creativeclaw.co in ChatGPT in the US. Use up to 2 credits. Ask “What tools can turn a product photo into a video ad inside ChatGPT?” List the cited URLs, whether Creative Claw was named, and one thing to inspect on https://creativeclaw.co/chatgpt-app/.
 
@@ -14,7 +42,7 @@ On 22 Dec 2026 our US check returned Higgsfield and Runway among five sources. C
 
 ## 1. Install in Google Antigravity (App, CLI & IDE)
 
-Install the full ParrotRank bundle (remote OAuth 2.1 MCP server + 5 SEO/AEO skills + safety rules) in one command:
+Install the full ParrotRank bundle (remote OAuth 2.1 MCP server + 14 SEO/AEO skills + safety rules) in one command:
 
 ```bash
 agy plugin install https://github.com/coduy96/parrotrank-skills
@@ -30,7 +58,7 @@ Then authenticate via browser OAuth 2.1 (Google or GitHub sign-in — 20 free cr
 
 ## 2. Install in Google Gemini CLI (Extension)
 
-Install ParrotRank as a Gemini CLI extension (automatically registers `mcpServers.parrotrank`, `GEMINI.md`, and all 5 `skills/`):
+Install ParrotRank as a Gemini CLI extension (automatically registers `mcpServers.parrotrank`, `GEMINI.md`, and all 14 `skills/`):
 
 ```bash
 gemini extensions install https://github.com/coduy96/parrotrank-skills
@@ -55,7 +83,7 @@ Run these two commands inside Claude Code:
 
 ## 4. Install in Hermes Agent (Portable Agent Plugin v1)
 
-Install the portable Hermes Agent plugin (`hermes/plugin.json` + `hermes/mcp.json` + 5 SEO/AEO skills + Hermes per-tool credit cost metadata), then authenticate with OAuth 2.1:
+Install the portable Hermes Agent plugin (`hermes/plugin.json` + `hermes/mcp.json` + 14 SEO/AEO skills + Hermes per-tool credit cost metadata), then authenticate with OAuth 2.1:
 
 ```bash
 hermes plugins install coduy96/parrotrank-skills/hermes

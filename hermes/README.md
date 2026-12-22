@@ -36,8 +36,17 @@ Then run `/reload-mcp` inside an active Hermes chat session (or `hermes mcp get 
 
 ## 4. Bundled Skills
 
-All five bundled skills trigger explicitly when you ask for **ParrotRank** and use the paid ParrotRank Cloud MCP service (20 free signup credits, then non-expiring PAYG credits) plus ParrotRank's pinned MIT npm CLIs (`aeo-lint@0.1.0` and `parrotrank@0.2.0`):
+[All 14 bundled skills](https://parrotrank.com/examples) trigger explicitly when you ask for **ParrotRank** and use the paid ParrotRank Cloud MCP service (20 free signup credits, then non-expiring PAYG credits) plus ParrotRank's pinned MIT npm CLIs (`aeo-lint@0.1.0` and `parrotrank@0.2.0`):
 
+- **`seo-audit`** — Audit a SaaS page.
+- **`competitor-keywords`** — Find competitor keywords.
+- **`keyword-discovery`** — Discover long-tail keywords.
+- **`seo-content-brief`** — Write a search content brief.
+- **`ranking-monitor`** — Monitor Google rankings.
+- **`ai-visibility-monitor`** — Monitor AI visibility.
+- **`link-prospects`** — Find backlink opportunities.
+- **`seo-fix`** — Fix Next.js SEO issues.
+- **`traffic-recovery`** — Investigate a traffic drop.
 - **`parrotrank`** — Core MCP + pinned CLI + 100% offline `aeo-lint@0.1.0` audit workflow.
 - **`ai-citation-brief`** — Compare mentions and cited URLs for one buyer question. This workflow runs through MCP without a CLI.
 - **`ship-seo`** — Pre-ship SEO/AEO quality gate before deploying landing pages or docs.

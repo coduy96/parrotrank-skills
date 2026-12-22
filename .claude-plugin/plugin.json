@@ -1,6 +1,6 @@
 {
   "name": "parrotrank",
-  "version": "0.4.3",
+  "version": "0.5.0",
   "description": "Find which pages AI answers cite, compare competitors and draft one evidence-based edit. Check Google rankings and audit public pages in Claude.",
   "displayName": "ParrotRank",
   "icon": "./assets/logo.png",
@@ -31,7 +31,16 @@
     "./skills/parrotrank",
     "./skills/offsite-aeo-citation-hunter",
     "./skills/ship-seo",
-    "./skills/youtube-to-seo-engine"
+    "./skills/youtube-to-seo-engine",
+    "./skills/seo-audit",
+    "./skills/competitor-keywords",
+    "./skills/keyword-discovery",
+    "./skills/seo-content-brief",
+    "./skills/ranking-monitor",
+    "./skills/ai-visibility-monitor",
+    "./skills/link-prospects",
+    "./skills/seo-fix",
+    "./skills/traffic-recovery"
   ],
   "mcpServers": "./.mcp.json"
 }
