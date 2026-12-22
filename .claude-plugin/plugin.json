@@ -1,7 +1,13 @@
 {
   "name": "parrotrank",
-  "version": "0.4.2",
-  "description": "Live Google SERP rankings, ChatGPT/Perplexity/Google AI Mode/Gemini citations, Core Web Vitals, and technical AEO audits + outcome SEO skills via ParrotRank MCP server.",
+  "version": "0.4.3",
+  "description": "Find which pages AI answers cite, compare competitors and draft one evidence-based edit. Check Google rankings and audit public pages in Claude.",
+  "displayName": "ParrotRank",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://parrotrank.com/docs",
+  "supportUrl": "https://parrotrank.com/contact",
+  "privacyPolicyUrl": "https://parrotrank.com/privacy",
+  "termsOfServiceUrl": "https://parrotrank.com/terms",
   "author": {
     "name": "ParrotRank",
     "email": "support@parrotrank.com",
@@ -21,6 +27,7 @@
     "parrotrank"
   ],
   "skills": [
+    "./skills/ai-citation-brief",
     "./skills/parrotrank",
     "./skills/offsite-aeo-citation-hunter",
     "./skills/ship-seo",

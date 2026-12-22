@@ -2,9 +2,19 @@
 
 > **ParrotRank offers both [ParrotRank Cloud](https://parrotrank.com)** (managed Streamable HTTP MCP server at `https://mcp.parrotrank.com/mcp` with 10 live SEO/AEO tools, Google SERP, ChatGPT/Perplexity/Google AI Mode/Gemini citation checks, historical rank snapshots, weekly Watchdog, and non-expiring PAYG credits starting with 20 free credits) **and MIT open-source plugins, extensions, skills, CLI, and offline `aeo-lint` tools** in this repository.
 
+## Which sites did ChatGPT cite for a product question?
+
+[Connect ParrotRank in Claude](https://claude.ai/directory/connectors/parrotrank) and paste this question after signing in.
+
+> Use ParrotRank to check creativeclaw.co in ChatGPT in the US. Use up to 2 credits. Ask “What tools can turn a product photo into a video ad inside ChatGPT?” List the cited URLs, whether Creative Claw was named, and one thing to inspect on https://creativeclaw.co/chatgpt-app/.
+
+On 22 Dec 2026 our US check returned Higgsfield and Runway among five sources. Creative Claw was absent from that answer. Results vary by run. [Inspect the snapshot and try the same settings](https://parrotrank.com/ai-citation-tracker?example=creative&utm_source=github&utm_medium=referral&utm_campaign=citation_gap&utm_content=creative_single). Opening the example costs no credits.
+
+[AI citation brief](./skills/ai-citation-brief/SKILL.md) guides the check, distinguishes a mention from a link and preserves the settings for a repeat run.
+
 ## 1. Install in Google Antigravity (App, CLI & IDE)
 
-Install the full ParrotRank bundle (remote OAuth 2.1 MCP server + 4 SEO/AEO skills + safety rules) in one command:
+Install the full ParrotRank bundle (remote OAuth 2.1 MCP server + 5 SEO/AEO skills + safety rules) in one command:
 
 ```bash
 agy plugin install https://github.com/coduy96/parrotrank-skills
@@ -20,7 +30,7 @@ Then authenticate via browser OAuth 2.1 (Google or GitHub sign-in — 20 free cr
 
 ## 2. Install in Google Gemini CLI (Extension)
 
-Install ParrotRank as a Gemini CLI extension (automatically registers `mcpServers.parrotrank`, `GEMINI.md`, and all 4 `skills/`):
+Install ParrotRank as a Gemini CLI extension (automatically registers `mcpServers.parrotrank`, `GEMINI.md`, and all 5 `skills/`):
 
 ```bash
 gemini extensions install https://github.com/coduy96/parrotrank-skills
@@ -45,7 +55,7 @@ Run these two commands inside Claude Code:
 
 ## 4. Install in Hermes Agent (Portable Agent Plugin v1)
 
-Install the portable Hermes Agent plugin (`hermes/plugin.json` + `hermes/mcp.json` + 4 SEO/AEO skills + Hermes per-tool credit cost metadata), then authenticate with OAuth 2.1:
+Install the portable Hermes Agent plugin (`hermes/plugin.json` + `hermes/mcp.json` + 5 SEO/AEO skills + Hermes per-tool credit cost metadata), then authenticate with OAuth 2.1:
 
 ```bash
 hermes plugins install coduy96/parrotrank-skills/hermes

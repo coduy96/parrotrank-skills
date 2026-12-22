@@ -8,12 +8,12 @@
   },
   "metadata": {
     "description": "Official ParrotRank SEO & AEO skills and remote MCP server plugin for Claude Code, Hermes Agent, Antigravity, Gemini CLI, and AI agents.",
-    "version": "0.4.2"
+    "version": "0.4.3"
   },
   "plugins": [
     {
       "name": "parrotrank",
-      "description": "Live Google SERP rankings, ChatGPT/Perplexity/Google AI Mode/Gemini citation checks, technical AEO audits, Core Web Vitals, and outcome SEO workflows via ParrotRank remote MCP server.",
+      "description": "Find which pages AI answers cite, compare competitors and draft one evidence-based edit. Check Google rankings and audit public pages in Claude.",
       "author": {
         "name": "ParrotRank",
         "email": "support@parrotrank.com"
