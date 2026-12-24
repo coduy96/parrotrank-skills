@@ -1,6 +1,6 @@
 {
   "name": "parrotrank",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Find which pages AI answers cite, compare competitors and draft one evidence-based edit. Check Google rankings and audit public pages in Claude.",
   "displayName": "ParrotRank",
   "icon": "./assets/logo.png",

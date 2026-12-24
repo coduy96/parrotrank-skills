@@ -21,7 +21,7 @@ This extension registers the `parrotrank` remote MCP server (`https://mcp.parrot
 | `competitor_gap` | `1` / `8` / `45` | Off-site Reddit/forum discussions (`1` cr), keyword gap (`8` cr), or AI citation pages (`45` cr) |
 | `domain_profile` | `1` / `4` / `39` | Domain Rating, backlinks, traffic (`1`–`4` cr), or 8-engine `full_aeo` rollup (`39` cr) |
 | `extract_competitor_page` | `1` | Clean Markdown (`<= 8,000` chars) or sitemap URL extraction |
-| `track_site_state` | `0` cr history / paid `run_check` | Register tracked domains or inspect historical rank snapshots (`0` cr), or run metered Watchdog checks (Builder+) |
+| `track_site_state` | 0–71 | History and registration cost 0. Registration and paid `run_check` require Starter+. Weekly Watchdog and webhooks require Builder+. A run costs 1 + keyword count + prompt count × engine bundle (1–5). |
 | `check_job` | `0` | Poll asynchronous jobs when a live tool returns `status: "pending"` with a `job_id` |
 
 ## Agent Operating Rules

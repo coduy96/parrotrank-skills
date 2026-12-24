@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "parrotrank",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Live Google SERP rankings, ChatGPT/Perplexity/Google AI Mode/Gemini citation checks, Core Web Vitals, technical AEO audits, and outcome SEO workflows via ParrotRank Cloud MCP.",
   "author": {
     "name": "ParrotRank",
@@ -44,7 +44,7 @@
             },
             "ai_citation_check": {
               "credits": [1, 5],
-              "note": "1-5 cr depending on engine count"
+              "note": "Google AI Mode alone costs 1. Any other single engine costs 2. Two or three engines cost 4. All four cost 5."
             },
             "keyword_intel": {
               "credits": [1, 14],
@@ -63,8 +63,8 @@
               "note": "Clean Markdown (<=8,000 chars) or site map"
             },
             "track_site_state": {
-              "credits": [0, 20],
-              "note": "0 cr register/history; metered run check"
+              "credits": [0, 71],
+              "note": "Register and history cost 0. A manual run (Starter+) costs 1 + keyword count + prompt count × engine bundle (1–5). Omitted settings can reuse saved values. Weekly Watchdog and webhooks require Builder+."
             },
             "check_job": {
               "credits": 0,

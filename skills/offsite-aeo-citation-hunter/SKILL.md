@@ -7,7 +7,7 @@ description: >-
   cite for buyer prompts using ParrotRank.
 license: MIT
 metadata:
-  version: "0.4.2"
+  version: "0.5.1"
   homepage: "https://parrotrank.com"
 ---
 
@@ -16,6 +16,8 @@ metadata:
 > **Paid Service & CLI Disclosure:** This workflow uses the **paid [ParrotRank Cloud](https://parrotrank.com) remote MCP service** (`https://mcp.parrotrank.com/mcp`; 20 free credits on signup, then non-expiring pay-as-you-go credits — per-step credit costs are listed below) and optionally runs ParrotRank's MIT open-source npm CLI pinned to `parrotrank@0.2.0`. Confirm with the user before running high-credit batch modes (`>= 8` credits, such as `45` cr `ai_citation_pages`).
 
 AI answer engines (ChatGPT, Perplexity, Google AI Mode, Gemini) frequently cite third-party discussions and comparison lists (Reddit, X Articles, GitHub `awesome-*` repos, docs roundups) over vendor homepages. Use this ParrotRank skill when requested to find the exact off-site URLs shaping buyer answers and close citation gaps.
+
+Confirm the total before any calls. With all four engines, two or three prompts plus one discussion search and one extraction cost up to 12 or 17 credits respectively. Adding the optional 45-credit report raises these totals to 57 or 62. Each CLI limit applies to one call only. Stop at the approved total and poll pending jobs using `check_job` without resubmitting.
 
 ## Step 1: Audit Live AI Citations for High-Intent Buyer Prompts (`4–5` cr / prompt)
 
@@ -29,7 +31,7 @@ If a check exceeds 35s and returns `status: "pending"`, call `check_job(job_id)`
 
 Record:
 - Whether `brand_named` and `domain_cited` are `true`/`false`
-- Every URL in `cited_urls[]` and `citation_surfaces[]`
+- Source URLs from `cited_urls[]`. Treat `citation_surfaces[]` as labels, never as URLs. Mark failed engines unavailable instead of counting them as missed citations.
 - Which `competitors_named[]` appeared instead
 
 ## Step 2: Hunt Live Off-Site Discussions (`1` cr)

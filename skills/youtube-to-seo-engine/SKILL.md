@@ -7,7 +7,7 @@ description: >-
   data from ParrotRank.
 license: MIT
 metadata:
-  version: "0.4.2"
+  version: "0.5.1"
   homepage: "https://parrotrank.com"
 ---
 
@@ -25,7 +25,7 @@ Stay within the requested stage. If limited to local inspection, use supplied ar
 
 ## Step 1: Pull Live SERP, PAA & AI Overview Data (`1–2` credits)
 
-Call `serp_rank_check` and `keyword_intel` (`mode: "autocomplete"`) via the paid ParrotRank MCP service (or pinned CLI):
+Run `serp_rank_check` once. Add `keyword_intel` (`mode: "autocomplete"`) only with a second approved credit. Include the optional extraction below in the total before requesting approval. For pending jobs, poll `check_job` without resubmitting.
 
 ```bash
 npx -y parrotrank@0.2.0 serp "<keyword>" --domain <domain> --gl us --aio --max-credits 1 --json
@@ -47,7 +47,7 @@ Follow these strict content rules:
 
 ## Step 3: Pre-Publish Offline AEO Verification (`$0 COGS`)
 
-Save the rendered HTML or Markdown draft locally and run the pinned offline linter:
+Only with permission to write files, save the HTML or Markdown draft locally. With permission to execute the pinned linter, run it on the local file.
 
 ```bash
 npx -y aeo-lint@0.1.0 --dir ./dist --query "<keyword>" --json

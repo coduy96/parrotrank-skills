@@ -7,7 +7,7 @@ description: >-
   landing pages, docs, or pSEO pages.
 license: MIT
 metadata:
-  version: "0.4.2"
+  version: "0.5.1"
   homepage: "https://parrotrank.com"
 ---
 
@@ -36,9 +36,9 @@ Inspect and propose fixes for the following items.
 
 ## Step 2: Live Keyword & SERP Intent Verification (`1–2` credits)
 
-Before locking `<title>`, `<h1>`, and slug, call the paid ParrotRank MCP tools (or pinned CLI):
-- `serp_rank_check` (`1` cr) with `keyword`, `gl: "us"`, `include_aio: true` — or `npx -y parrotrank@0.2.0 serp "<target keyword>" --gl us --aio --json`.
-- `keyword_intel` (`1` cr) with `mode: "autocomplete"` — or `npx -y parrotrank@0.2.0 keywords "<target keyword>" --mode autocomplete --max-credits 2 --json`.
+Choose one check for 1 credit or both for 2 credits. Only call the approved tools. For pending jobs, poll `check_job` without resubmitting.
+- `serp_rank_check` (`1` cr) with `keyword`, `gl: "us"`, `include_aio: true` — or `npx -y parrotrank@0.2.0 serp "<target keyword>" --gl us --aio --max-credits 1 --json`.
+- `keyword_intel` (`1` cr) with `mode: "autocomplete"` — or `npx -y parrotrank@0.2.0 keywords "<target keyword>" --mode autocomplete --max-credits 1 --json`.
 
 Align `<title>`, `<h1>`, and `FAQPage` JSON-LD with real SERP People-Also-Ask questions and AI Overview entities.
 

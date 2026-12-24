@@ -1,7 +1,7 @@
 ---
 name: parrotrank-api
 description: Live Google SERP rankings, ChatGPT/Perplexity/Google AI Mode citation checks, technical AEO audits, Core Web Vitals, keyword intelligence, competitor gaps, and rank history via ParrotRank Cloud REST API and Remote Streamable HTTP MCP.
-version: 0.2.0
+version: 0.2.1
 license: MIT
 homepage: https://parrotrank.com
 ---
@@ -43,7 +43,7 @@ Browse [108 prompts](https://parrotrank.com/examples) or read the [JSON catalog]
 | `competitor_gap` | 1 / 8 / 45 | `target_domain`, `competitors?[]`, `mode`, `limit?`, `query?` | `offsite_discussions` (`1` cr), `keywords` / `pages` (`8` cr), `ai_citation_pages` (`45` cr, Builder+) |
 | `domain_profile` | 1 / 4 / 39 | `domain`, `depth?` (`light`\|`standard`\|`full_aeo`) | Ahrefs DR (`light` `1` cr), backlinks & Similarweb (`standard` `4` cr), 8-engine AI citation rollup (`full_aeo` `39` cr, Builder+) |
 | `extract_competitor_page` | 1 | `url`, `mode?` (`markdown`\|`site_map`) | Clean Markdown (<= 8,000 chars) + headings/entities or site URL map |
-| `track_site_state` | 0+ | `action` (`register`\|`history`\|`run_check`), `domain`, `keywords?[]`, `prompts?[]`, `watchdog_enabled?` | Register domain & fetch history (`0` cr, Starter+); run check or weekly Watchdog (Builder+) |
+| `track_site_state` | 0–71 | `action` (`register`\|`history`\|`run_check`), `domain`, `keywords?[]`, `prompts?[]`, `country?`, `engines?[]`, `watchdog_enabled?`, `webhook_url?` | History and registration cost 0. Registration and manual checks require Starter+. A run costs 1 + keyword count + prompt count × engine bundle (1–5), up to 71. Confirm saved inputs first. Weekly Watchdog and webhooks require Builder+. |
 | `check_job` | 0 | `job_id` | Poll an asynchronous job returned when a request exceeds the 35s synchronous budget |
 
 ## Example REST Requests
